@@ -1,0 +1,16 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+}
+
+textarea {
+	margin: 0;
+	font-size: 2em;
+	width: 100dvw;
+	height: 100dvh;
+	border: 0;
+	resize: none;
+}
